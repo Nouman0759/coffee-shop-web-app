@@ -1,0 +1,186 @@
+{
+  "products": [
+    {
+      "id": "sourdough-loaf",
+      "name": "Sourdough Loaf",
+      "price": 6.5,
+      "category": "Bread",
+      "favorite": true,
+      "img": "/images/product-1.png",
+      "description": "A naturally leavened loaf with a crisp crust and an open, tangy crumb."
+    },
+    {
+      "id": "rye-bread",
+      "name": "Rye Bread",
+      "price": 5.75,
+      "category": "Bread",
+      "favorite": false,
+      "img": "/images/product-2.png",
+      "description": "Dense and earthy, baked with a blend of rye and wheat flour."
+    },
+    {
+      "id": "multigrain-loaf",
+      "name": "Multigrain Loaf",
+      "price": 6.25,
+      "category": "Bread",
+      "favorite": false,
+      "img": "/images/product-3.png",
+      "description": "Packed with oats, flax, and sunflower seeds for a hearty bite."
+    },
+    {
+      "id": "cinnamon-raisin-bread",
+      "name": "Cinnamon Raisin Bread",
+      "price": 6.75,
+      "category": "Bread",
+      "favorite": false,
+      "img": "/images/product-4.png",
+      "description": "Swirled with cinnamon sugar and studded with plump raisins."
+    },
+    {
+      "id": "chocolate-fudge-cake",
+      "name": "Chocolate Fudge Cake",
+      "price": 28,
+      "category": "Cake",
+      "favorite": true,
+      "img": "/images/product-5.png",
+      "description": "Three layers of dark chocolate cake with a silky fudge frosting."
+    },
+    {
+      "id": "red-velvet-cake",
+      "name": "Red Velvet Cake",
+      "price": 30,
+      "category": "Cake",
+      "favorite": false,
+      "img": "/images/product-6.png",
+      "description": "Classic red velvet with a tangy cream cheese frosting."
+    },
+    {
+      "id": "blueberry-muffin",
+      "name": "Blueberry Muffin",
+      "price": 3.5,
+      "category": "Muffins",
+      "favorite": false,
+      "img": "/images/featured-1.png",
+      "description": "Loaded with fresh blueberries and a crunchy sugar top."
+    },
+    {
+      "id": "banana-nut-muffin",
+      "name": "Banana Nut Muffin",
+      "price": 3.75,
+      "category": "Muffins",
+      "favorite": false,
+      "img": "/images/product-1.png",
+      "description": "Moist banana muffin folded with toasted walnuts."
+    },
+    {
+      "id": "butter-croissant",
+      "name": "Butter Croissant",
+      "price": 3.25,
+      "category": "Croissant",
+      "favorite": true,
+      "img": "/images/featured-2.png",
+      "description": "Laminated, flaky, and baked fresh every morning."
+    },
+    {
+      "id": "almond-croissant",
+      "name": "Almond Croissant",
+      "price": 3.75,
+      "category": "Croissant",
+      "favorite": false,
+      "img": "/images/product-2.png",
+      "description": "Filled with almond cream and topped with sliced almonds."
+    },
+    {
+      "id": "lemon-tart",
+      "name": "Lemon Tart",
+      "price": 5.5,
+      "category": "Tart",
+      "favorite": false,
+      "img": "/images/featured-3.png",
+      "description": "Buttery shortcrust filled with a bright, tangy lemon curd."
+    },
+    {
+      "id": "fruit-tart",
+      "name": "Fruit Tart",
+      "price": 6,
+      "category": "Tart",
+      "favorite": false,
+      "img": "/images/product-3.png",
+      "description": "Vanilla pastry cream topped with a rainbow of fresh fruit."
+    },
+    {
+      "id": "puff-pastry",
+      "name": "Puff Pastry",
+      "price": 4,
+      "category": "Pastry",
+      "favorite": false,
+      "img": "/images/product-4.png",
+      "description": "Dozens of buttery layers, baked until golden and crisp."
+    },
+    {
+      "id": "glazed-doughnuts",
+      "name": "Glazed Doughnuts",
+      "price": 3,
+      "category": "Pastry",
+      "favorite": true,
+      "img": "/images/product-5.png",
+      "description": "Soft, pillowy doughnuts finished with a classic sugar glaze."
+    },
+    {
+      "id": "fudge-brownies",
+      "name": "Fudge Brownies",
+      "price": 4.5,
+      "category": "Pastry",
+      "favorite": false,
+      "img": "/images/product-6.png",
+      "description": "Rich, dense, and fudgy, with a crackly top."
+    }
+  ],
+  "users": [
+    {
+      "id": "3f51fc26-3a72-416b-8679-be0050de958d",
+      "name": "Muhammad Nouman Malik",
+      "email": "nouman17345@gmail.com",
+      "passwordHash": "362300aa7d49b5b0f60bb38f9c3afa19:a34c3965ecb1a850167e0b77f423617485f02e9395fca6eac492ac3ddc64362fccc52edd0fd965e37eca0523d4bf51647b72fc6fe8d00099135edddd5ed1437d",
+      "createdAt": "2026-08-31T08:20:33.835Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "5d48cf836fcead0d6eb1edf6f15a24896233711cabbb85924b8b33d2ed2dceaf",
+      "userId": "3f51fc26-3a72-416b-8679-be0050de958d",
+      "expiresAt": 1788773062346
+    }
+  ],
+  "orders": [
+    {
+      "id": "b18d3c1a-4f66-4a8c-aa9d-9aa307b1f58d",
+      "userId": "3f51fc26-3a72-416b-8679-be0050de958d",
+      "items": [
+        {
+          "productId": "glazed-doughnuts",
+          "name": "Glazed Doughnuts",
+          "price": 3,
+          "qty": 2,
+          "lineTotal": 6
+        },
+        {
+          "productId": "fudge-brownies",
+          "name": "Fudge Brownies",
+          "price": 4.5,
+          "qty": 1,
+          "lineTotal": 4.5
+        }
+      ],
+      "customer": {
+        "name": "Muhammad Nouman Malik",
+        "email": "nouman17345@gmail.com",
+        "address": "12345"
+      },
+      "total": 10.5,
+      "status": "placed",
+      "createdAt": "2026-08-31T08:20:57.740Z"
+    }
+  ],
+  "contactMessages": []
+}
