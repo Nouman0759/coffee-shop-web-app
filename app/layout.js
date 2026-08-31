@@ -2,6 +2,7 @@ import { Sansita_Swashed, Poppins, Inter } from "next/font/google";
 import "./globals.css";
 import { AuthProvider } from "@/context/AuthContext";
 import { CartProvider } from "@/context/CartContext";
+import { Analytics } from "@vercel/analytics/next";
 
 const sansita = Sansita_Swashed({
   subsets: ["latin"],
@@ -34,6 +35,7 @@ export default function RootLayout({ children }) {
         <AuthProvider>
           <CartProvider>{children}</CartProvider>
         </AuthProvider>
+        <Analytics />
       </body>
     </html>
   );
